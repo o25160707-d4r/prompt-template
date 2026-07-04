@@ -1,0 +1,6 @@
+{
+  "name": "PromptArchitect",
+  "description": "Structured 5-component prompt builder with template libraries, secure collections, and GitHub/Telegram integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
